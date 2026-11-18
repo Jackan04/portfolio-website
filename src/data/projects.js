@@ -3,6 +3,14 @@ const categories = ["web", "mobile", "design"];
 const projects = [
   {
     category: categories[0],
+    url: "https://github.com/Jackan04/ProductCatalogAPI",
+    title: "Product Catalog API",
+    preview:
+      "A small REST API for managing products. I built this project to practice building a backend with ASP.NET Core, Entity Framework Core, and PostgreSQL.",
+    featured: false,
+  },
+  {
+    category: categories[0],
     url: "https://github.com/Jackan04/chat-app-client",
     title: "Chat App",
     preview:

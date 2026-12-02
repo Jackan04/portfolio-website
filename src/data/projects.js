@@ -4,9 +4,9 @@ const projects = [
   {
     category: categories[0],
     url: "https://github.com/Jackan04/ProductCatalogAPI",
-    title: "Product Catalog API",
+    title: "E-Commerce API",
     preview:
-      "A small REST API for managing products. I built this project to practice building a backend with ASP.NET Core, Entity Framework Core, and PostgreSQL.",
+      "A work-in-progress e-commerce backend built with C#, ASP.NET Core, Entity Framework Core, and PostgreSQL. The goal is to develop a fully functional web shop, starting with the REST API and later expanding it with a separate React-based client.",
     featured: false,
   },
   {
